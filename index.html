@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawHaven — Premium Pet Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="paw-loader">
+                <svg viewBox="0 0 60 60" class="paw-svg">
+                    <ellipse cx="30" cy="38" rx="12" ry="10" fill="var(--accent)"/>
+                    <ellipse cx="18" cy="22" rx="6" ry="7" fill="var(--accent)" transform="rotate(-15 18 22)"/>
+                    <ellipse cx="42" cy="22" rx="6" ry="7" fill="var(--accent)" transform="rotate(15 42 22)"/>
+                    <ellipse cx="12" cy="32" rx="5" ry="6" fill="var(--accent)" transform="rotate(-25 12 32)"/>
+                    <ellipse cx="48" cy="32" rx="5" ry="6" fill="var(--accent)" transform="rotate(25 48 32)"/>
+                </svg>
+            </div>
+            <p class="preloader-text">PawHaven</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <svg viewBox="0 0 40 40" class="nav-logo-icon">
+                    <ellipse cx="20" cy="26" rx="8" ry="7" fill="currentColor"/>
+                    <ellipse cx="12" cy="15" rx="4" ry="5" fill="currentColor" transform="rotate(-15 12 15)"/>
+                    <ellipse cx="28" cy="15" rx="4" ry="5" fill="currentColor" transform="rotate(15 28 15)"/>
+                    <ellipse cx="8" cy="22" rx="3.5" ry="4" fill="currentColor" transform="rotate(-25 8 22)"/>
+                    <ellipse cx="32" cy="22" rx="3.5" ry="4" fill="currentColor" transform="rotate(25 32 22)"/>
+                </svg>
+                <span>PawHaven</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="nav-cart" aria-label="Cart">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/>
+                    </svg>
+                    <span class="cart-badge">3</span>
+                </button>
+                <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="index.html" class="mobile-link active">Home</a>
+            <a href="products.html" class="mobile-link">Products</a>
+            <a href="about.html" class="mobile-link">About</a>
+            <a href="contact.html" class="mobile-link">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge" data-animate="fade-up">
+                <span class="badge-dot"></span>
+                Dhaka's Most Trusted Pet Shop
+            </div>
+            <h1 class="hero-title" data-animate="fade-up" data-delay="100">
+                Where Every <span class="text-accent">Paw</span><br>
+                Finds Its <span class="text-stroke">Home</span>
+            </h1>
+            <p class="hero-desc" data-animate="fade-up" data-delay="200">
+                Premium pet food, accessories & care products — curated with love for your furry family members. Because they deserve nothing but the best.
+            </p>
+            <div class="hero-cta" data-animate="fade-up" data-delay="300">
+                <a href="products.html" class="btn btn-primary">
+                    <span>Shop Now</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="about.html" class="btn btn-ghost">Our Story</a>
+            </div>
+            <div class="hero-stats" data-animate="fade-up" data-delay="400">
+                <div class="stat">
+                    <span class="stat-number" data-count="500">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Products</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="2000">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Happy Pets</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Brands</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual" data-animate="fade-left">
+            <div class="hero-image-wrapper">
+                <div class="hero-image-card">
+                    <div class="hero-img-placeholder">
+                        <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Cat silhouette illustration -->
+                            <defs>
+                                <linearGradient id="catGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#F4A261;stop-opacity:1"/>
+                                    <stop offset="100%" style="stop-color:#E76F51;stop-opacity:1"/>
+                                </linearGradient>
+                                <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FFF8F0;stop-opacity:1"/>
+                                    <stop offset="100%" style="stop-color:#FFE8D6;stop-opacity:1"/>
+                                </linearGradient>
+                            </defs>
+                            <rect width="400" height="500" rx="24" fill="url(#bgGrad)"/>
+                            <!-- Decorative circles -->
+                            <circle cx="320" cy="80" r="60" fill="#F4A261" opacity="0.15"/>
+                            <circle cx="80" cy="420" r="40" fill="#E76F51" opacity="0.1"/>
+                            <!-- Cat body -->
+                            <ellipse cx="200" cy="340" rx="80" ry="60" fill="url(#catGrad)"/>
+                            <!-- Cat head -->
+                            <circle cx="200" cy="240" r="55" fill="url(#catGrad)"/>
+                            <!-- Ears -->
+                            <polygon points="160,200 145,155 180,195" fill="url(#catGrad)"/>
+                            <polygon points="240,200 255,155 220,195" fill="url(#catGrad)"/>
+                            <polygon points="163,198 152,165 178,195" fill="#FFD6A5" opacity="0.6"/>
+                            <polygon points="237,198 248,165 222,195" fill="#FFD6A5" opacity="0.6"/>
+                            <!-- Eyes -->
+                            <ellipse cx="180" cy="235" rx="10" ry="12" fill="#2D3436"/>
+                            <ellipse cx="220" cy="235" rx="10" ry="12" fill="#2D3436"/>
+                            <ellipse cx="182" cy="232" rx="4" ry="4" fill="white"/>
+                            <ellipse cx="222" cy="232" rx="4" ry="4" fill="white"/>
+                            <!-- Nose -->
+                            <polygon points="200,252 195,258 205,258" fill="#E17055"/>
+                            <!-- Whiskers -->
+                            <line x1="145" y1="250" x2="185" y2="255" stroke="#2D3436" stroke-width="1.5" opacity="0.4"/>
+                            <line x1="145" y1="260" x2="185" y2="260" stroke="#2D3436" stroke-width="1.5" opacity="0.4"/>
+                            <line x1="215" y1="255" x2="255" y2="250" stroke="#2D3436" stroke-width="1.5" opacity="0.4"/>
+                            <line x1="215" y1="260" x2="255" y2="260" stroke="#2D3436" stroke-width="1.5" opacity="0.4"/>
+                            <!-- Tail -->
+                            <path d="M 280 340 Q 320 300 310 250 Q 305 230 320 220" fill="none" stroke="url(#catGrad)" stroke-width="12" stroke-linecap="round"/>
+                            <!-- Paws -->
+                            <ellipse cx="160" cy="390" rx="20" ry="12" fill="url(#catGrad)"/>
+                            <ellipse cx="240" cy="390" rx="20" ry="12" fill="url(#catGrad)"/>
+                            <!-- Text -->
+                            <text x="200" y="460" text-anchor="middle" font-family="serif" font-size="18" fill="#E76F51" font-weight="bold">🐾 Your Best Friend's Store</text>
+                        </svg>
+                    </div>
+                </div>
+                <div class="floating-card fc-1">
+                    <div class="fc-icon">🐱</div>
+                    <div class="fc-text">
+                        <span class="fc-title">Premium Cat Food</span>
+                        <span class="fc-sub">50+ varieties</span>
+                    </div>
+                </div>
+                <div class="floating-card fc-2">
+                    <div class="fc-icon">⭐</div>
+                    <div class="fc-text">
+                        <span class="fc-title">Top Rated</span>
+                        <span class="fc-sub">4.9/5 Reviews</span>
+                    </div>
+                </div>
+                <div class="floating-card fc-3">
+                    <div class="fc-icon">🚚</div>
+                    <div class="fc-text">
+                        <span class="fc-title">Fast Delivery</span>
+                        <span class="fc-sub">All over Dhaka</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories section" id="categories">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Categories</span>
+                <h2 class="section-title">Shop by <span class="text-accent">Category</span></h2>
+                <p class="section-desc">Everything your pet needs, organized just the way you like it</p>
+            </div>
+            <div class="categories-grid">
+                <a href="products.html" class="category-card" data-animate="fade-up" data-delay="0">
+                    <div class="cat-icon-wrap">
+                        <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="38" fill="#FFF3E6"/><text x="40" y="50" text-anchor="middle" font-size="32">🍖</text></svg>
+                    </div>
+                    <h3>Pet Food</h3>
+                    <p>Premium nutrition for cats & dogs</p>
+                    <span class="cat-count">120+ items</span>
+                </a>
+                <a href="products.html" class="category-card" data-animate="fade-up" data-delay="100">
+                    <div class="cat-icon-wrap">
+                        <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="38" fill="#E6F7F1"/><text x="40" y="50" text-anchor="middle" font-size="32">🧸</text></svg>
+                    </div>
+                    <h3>Toys & Play</h3>
+                    <p>Interactive fun for every pet</p>
+                    <span class="cat-count">85+ items</span>
+                </a>
+                <a href="products.html" class="category-card" data-animate="fade-up" data-delay="200">
+                    <div class="cat-icon-wrap">
+                        <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="38" fill="#F0E6FF"/><text x="40" y="50" text-anchor="middle" font-size="32">🏥</text></svg>
+                    </div>
+                    <h3>Health & Care</h3>
+                    <p>Supplements, grooming & hygiene</p>
+                    <span class="cat-count">95+ items</span>
+                </a>
+                <a href="products.html" class="category-card" data-animate="fade-up" data-delay="300">
+                    <div class="cat-icon-wrap">
+                        <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="38" fill="#FFE6EC"/><text x="40" y="50" text-anchor="middle" font-size="32">🛏️</text></svg>
+                    </div>
+                    <h3>Beds & Furniture</h3>
+                    <p>Cozy spaces for rest & comfort</p>
+                    <span class="cat-count">60+ items</span>
+                </a>
+                <a href="products.html" class="category-card" data-animate="fade-up" data-delay="400">
+                    <div class="cat-icon-wrap">
+                        <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="38" fill="#E6F0FF"/><text x="40" y="50" text-anchor="middle" font-size="32">🪥</text></svg>
+                    </div>
+                    <h3>Litter & Hygiene</h3>
+                    <p>Clean living essentials</p>
+                    <span class="cat-count">45+ items</span>
+                </a>
+                <a href="products.html" class="category-card" data-animate="fade-up" data-delay="500">
+                    <div class="cat-icon-wrap">
+                        <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="38" fill="#FFF8E6"/><text x="40" y="50" text-anchor="middle" font-size="32">👕</text></svg>
+                    </div>
+                    <h3>Accessories</h3>
+                    <p>Collars, leashes & outfits</p>
+                    <span class="cat-count">75+ items</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured section">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Bestsellers</span>
+                <h2 class="section-title">Our Customers' <span class="text-accent">Favorites</span></h2>
+                <p class="section-desc">The most loved products by pet parents in Dhaka</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card" data-animate="fade-up" data-delay="0">
+                    <div class="product-img">
+                        <div class="product-placeholder" style="background: linear-gradient(135deg, #FFE8D6, #F4A261);">
+                            <span style="font-size:48px">🐱</span>
+                            <span class="prod-emoji-label">Cat Food</span>
+                        </div>
+                        <span class="product-badge">Bestseller</span>
+                        <div class="product-overlay">
+                            <button class="btn-icon" title="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="btn-icon" title="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Cat Food</span>
+                        <h3>Royal Canin Indoor Adult</h3>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div>
+                            <span>(128)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">৳1,850</span>
+                            <span class="price-old">৳2,100</span>
+                        </div>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card" data-animate="fade-up" data-delay="100">
+                    <div class="product-img">
+                        <div class="product-placeholder" style="background: linear-gradient(135deg, #D6F5E6, #52B788);">
+                            <span style="font-size:48px">🐕</span>
+                            <span class="prod-emoji-label">Dog Food</span>
+                        </div>
+                        <span class="product-badge new">New</span>
+                        <div class="product-overlay">
+                            <button class="btn-icon" title="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="btn-icon" title="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Dog Food</span>
+                        <h3>Pedigree Adult Chicken & Veg</h3>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div>
+                            <span>(96)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">৳950</span>
+                            <span class="price-old">৳1,100</span>
+                        </div>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card" data-animate="fade-up" data-delay="200">
+                    <div class="product-img">
+                        <div class="product-placeholder" style="background: linear-gradient(135deg, #E6D6FF, #9B72CF);">
+                            <span style="font-size:48px">🧶</span>
+                            <span class="prod-emoji-label">Cat Toy</span>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="btn-icon" title="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="btn-icon" title="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Toys</span>
+                        <h3>Interactive Feather Ball Toy</h3>
+                        <div class="product-rating">
+                            <div class="stars">★★★★☆</div>
+                            <span>(74)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">৳320</span>
+                        </div>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card" data-animate="fade-up" data-delay="300">
+                    <div class="product-img">
+                        <div class="product-placeholder" style="background: linear-gradient(135deg, #FFE6EC, #FF6B8A);">
+                            <span style="font-size:48px">🧴</span>
+                            <span class="prod-emoji-label">Shampoo</span>
+                        </div>
+                        <span class="product-badge sale">-20%</span>
+                        <div class="product-overlay">
+                            <button class="btn-icon" title="Quick View">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                            <button class="btn-icon" title="Add to Wishlist">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Grooming</span>
+                        <h3>Bio-Groom Silk Shampoo</h3>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div>
+                            <span>(52)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">৳680</span>
+                            <span class="price-old">৳850</span>
+                        </div>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="section-cta" data-animate="fade-up">
+                <a href="products.html" class="btn btn-primary">
+                    <span>View All Products</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / Trust Section -->
+    <section class="trust section">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Why PawHaven</span>
+                <h2 class="section-title">Why Pet Parents <span class="text-accent">Trust</span> Us</h2>
+            </div>
+            <div class="trust-grid">
+                <div class="trust-card" data-animate="fade-up" data-delay="0">
+                    <div class="trust-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            <path d="M9 12l2 2 4-4" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>100% Authentic</h3>
+                    <p>Every product is sourced directly from authorized distributors. No duplicates, no compromises.</p>
+                </div>
+                <div class="trust-card" data-animate="fade-up" data-delay="100">
+                    <div class="trust-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+                            <rect x="1" y="3" width="22" height="18" rx="3"/>
+                            <path d="M1 9h22"/>
+                            <circle cx="7" cy="15" r="2"/>
+                        </svg>
+                    </div>
+                    <h3>Easy Payment</h3>
+                    <p>bKash, Nagad, Rocket, or Cash on Delivery — pay the way that's easiest for you.</p>
+                </div>
+                <div class="trust-card" data-animate="fade-up" data-delay="200">
+                    <div class="trust-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+                            <path d="M16 16l4-4-4-4"/><path d="M20 12H4"/>
+                            <path d="M4 4v16"/>
+                        </svg>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Same-day delivery inside Dhaka. Your pet shouldn't have to wait for their favorites.</p>
+                </div>
+                <div class="trust-card" data-animate="fade-up" data-delay="300">
+                    <div class="trust-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+                            <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+                        </svg>
+                    </div>
+                    <h3>Expert Advice</h3>
+                    <p>Our team includes real pet parents who can guide you on the best products for your fur baby.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Reviews</span>
+                <h2 class="section-title">What Pet Parents <span class="text-accent">Say</span></h2>
+            </div>
+            <div class="testimonials-slider" data-animate="fade-up">
+                <div class="testimonial-card active">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"আমার বিড়ালের জন্য Royal Canin খুঁজছিলাম অনেকদিন। PawHaven থেকে অর্ডার দিলাম, নেক্সট ডে-ই পেয়ে গেলাম! 100% অরিজিনাল প্রোডাক্ট।"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RM</div>
+                        <div>
+                            <strong>Rashida M.</strong>
+                            <span>Cat Mom, Dhanmondi</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Best pet shop in Dhaka! The website makes it so easy to find what I need. My dog loves the treats from here. Highly recommended for all pet parents!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">TH</div>
+                        <div>
+                            <strong>Tanvir H.</strong>
+                            <span>Dog Dad, Uttara</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"প্রোডাক্টের কোয়ালিটি অসাধারণ! ক্যাশ অন ডেলিভারি অপশন থাকায় অর্ডার করতে কোনো ঝামেলা নেই। আমি নিয়মিত অর্ডার করি এখান থেকে।"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">NA</div>
+                        <div>
+                            <strong>Nusrat A.</strong>
+                            <span>Pet Parent, Mirpur</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-dots">
+                <button class="dot active" data-index="0"></button>
+                <button class="dot" data-index="1"></button>
+                <button class="dot" data-index="2"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner section">
+        <div class="container">
+            <div class="cta-inner" data-animate="fade-up">
+                <div class="cta-content">
+                    <h2>Get <span class="text-accent">10% Off</span> Your First Order!</h2>
+                    <p>Join the PawHaven family today. Subscribe to our newsletter and get an exclusive discount on your very first purchase.</p>
+                    <div class="cta-form">
+                        <input type="email" placeholder="Enter your email" class="cta-input">
+                        <button class="btn btn-primary">Subscribe</button>
+                    </div>
+                </div>
+                <div class="cta-visual">
+                    <div class="cta-paws">
+                        <span>🐾</span><span>🐾</span><span>🐾</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <svg viewBox="0 0 40 40" class="nav-logo-icon">
+                            <ellipse cx="20" cy="26" rx="8" ry="7" fill="currentColor"/>
+                            <ellipse cx="12" cy="15" rx="4" ry="5" fill="currentColor" transform="rotate(-15 12 15)"/>
+                            <ellipse cx="28" cy="15" rx="4" ry="5" fill="currentColor" transform="rotate(15 28 15)"/>
+                            <ellipse cx="8" cy="22" rx="3.5" ry="4" fill="currentColor" transform="rotate(-25 8 22)"/>
+                            <ellipse cx="32" cy="22" rx="3.5" ry="4" fill="currentColor" transform="rotate(25 32 22)"/>
+                        </svg>
+                        <span>PawHaven</span>
+                    </a>
+                    <p>Dhaka's premium destination for pet food, accessories & care products. Because your pets deserve the best.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" aria-label="WhatsApp">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="products.html">All Products</a>
+                    <a href="products.html">Cat Food</a>
+                    <a href="products.html">Dog Food</a>
+                    <a href="products.html">Accessories</a>
+                    <a href="about.html">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <a href="contact.html">Contact Us</a>
+                    <a href="#">Shipping Info</a>
+                    <a href="#">Return Policy</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Track Order</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>📍 Dhanmondi 27, Dhaka</p>
+                    <p>📞 +880 1XXX-XXXXXX</p>
+                    <p>✉️ hello@pawhaven.com</p>
+                    <p>🕐 Sat-Thu: 10AM - 9PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PawHaven. All rights reserved.</p>
+                <div class="payment-methods">
+                    <span>bKash</span>
+                    <span>Nagad</span>
+                    <span>Rocket</span>
+                    <span>COD</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to Top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
